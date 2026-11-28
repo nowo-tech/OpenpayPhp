@@ -41,6 +41,7 @@ Consumers that still call `Openpay\Data\Openpay` / `OpenpayApi::createRoot()` ne
 
 ### Changed
 
+- PHP 8.6 support in CI (stable, no allowed failures): `composer.json` allows PHP below 8.7 (was below 8.6) and a forward-compatibility workflow runs the suite on PHP 8.6.
 - Demo: runs in UiKit's demo platform shell (`nowo-tech/ui-kit-bundle` ^2.60); the demo's own header is gone, the pages use the shell page headers and section cards, and the mock notice is a shell flash. The README screenshot spec no longer shows the Symfony toolbar. Demo only, no bundle change.
 
 ### Demo
