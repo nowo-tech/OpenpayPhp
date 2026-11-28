@@ -77,7 +77,7 @@ $customer = $session->run(static fn (Client $client) => $client->customers->crea
 
 ## Requirements
 
-- PHP **8.3+** (`>=8.3 <8.6`) with `ext-curl` and `ext-json`
+- PHP **8.3+** (`>=8.3 <8.7`) with `ext-curl` and `ext-json`
 - No framework dependency (plain PHP library; the Symfony 8 demo is illustrative)
 
 ## Documentation
