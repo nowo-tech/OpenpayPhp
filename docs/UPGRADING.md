@@ -3,6 +3,7 @@
 ## Table of contents
 
 - [Unreleased](#unreleased)
+- [To 1.6.2](#to-162)
 - [To 1.6.0](#to-160)
 - [To 1.4.0](#to-140)
 - [To 1.3.0](#to-130)
@@ -22,6 +23,14 @@
   - [`reset()` no longer reads `OPENPAY_*`](#reset-no-longer-reads-openpay_)
 
 ## Unreleased
+
+## To 1.6.2
+
+From **1.6.1**:
+
+```bash
+composer update nowo-tech/openpay-php
+```
 
 ## To 1.6.0
 

@@ -19,6 +19,7 @@ Consumers that still call `Openpay\Data\Openpay` / `OpenpayApi::createRoot()` ne
 ## Table of contents
 
 - [[Unreleased]](#unreleased)
+- [[1.6.2] - 2026-12-13](#162---2026-12-13)
 - [[1.6.1] - 2026-11-13](#161---2026-11-13)
 - [[1.6.0] - 2026-11-13](#160---2026-11-13)
 - [[1.5.0]](#150)
@@ -38,6 +39,8 @@ Consumers that still call `Openpay\Data\Openpay` / `OpenpayApi::createRoot()` ne
 - [[3.1.1.1] - 2026-08-21](#3111---2026-08-21)
 
 ## [Unreleased]
+
+## [1.6.2] - 2026-12-13
 
 ### Changed
 
